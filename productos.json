@@ -58,7 +58,7 @@
   {
     "marca": "coca-cola",
     "nombre": "coca cola pet 1.5ltr x12u",
-    "precio": 65000,
+    "precio": 66000,
     "imagen": "img/coca-cola/coca1.5litros.jpg",
     "permitemitad": true
   },
@@ -1245,21 +1245,21 @@
   {
     "marca": "beer",
     "nombre": "andina light lata 310cm x24u",
-    "precio": 48000,
+    "precio": 51000,
     "imagen": "img/beer/andinalightlata.jpg",
     "permitemitad": false
   },
   {
     "marca": "beer",
     "nombre": "andina latota 473ml x12u",
-    "precio": 29000,
+    "precio": 32000,
     "imagen": "img/beer/andina473.jpg",
     "permitemitad": false
   },
   {
     "marca": "beer",
     "nombre": "andina lata 310cm x24u",
-    "precio": 48000,
+    "precio": 51000,
     "imagen": "img/beer/andina310lata.jpg",
     "permitemitad": false
   },
@@ -1273,7 +1273,7 @@
   {
     "marca": "beer",
     "nombre": "heineken botella 250ml x24u pet",
-    "precio": 57000,
+    "precio": 65000,
     "imagen": "img/beer/heinekenbot.jpg",
     "permitemitad": false
   },

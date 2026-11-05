@@ -9,7 +9,7 @@
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#fdb813">
     <style>
-        /* Estilos limpios para la barra horizontal de subcategorías */
+        /* Estilos para la barra horizontal de subcategorías */
         .subcategories-bar {
             display: flex;
             gap: 8px;
@@ -41,6 +41,17 @@
             color: #ffffff;
             border-color: #d32f2f;
             box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        /* Estilo visual para productos agotados */
+        .bloque-afiche-promo.producto-agotado .control-cantidad {
+            background-color: #f8f8f8;
+            border: 1px dashed #cccccc;
+            border-radius: 8px;
+            justify-content: center;
+        }
+        .bloque-afiche-promo.producto-agotado img {
+            opacity: 0.6;
         }
     </style>
 </head>
@@ -100,7 +111,7 @@
                 <button class="btn-regresar-marcas" onclick="mostrarMenuMarcas()" style="margin-bottom: 10px;">
                     <i class="fas fa-arrow-left"></i> Ver todas las marcas
                 </button>
-                <!-- Barra horizontal de subcategorías integrada en el espacio del título anterior -->
+                <!-- Barra horizontal de subcategorías integrada -->
                 <div id="subcategories-bar" class="subcategories-bar"></div>
             </div>
             <div id="contenedor-productos-dinamicos" class="grid-tarjetas-promocionales"></div>
@@ -127,20 +138,15 @@
             subcategoriaActualGlobal = subcategoria;
             localStorage.setItem('marcaActual', marca);
             
-            // Limpiamos el buscador al cambiar de marca
             document.getElementById('busqueda').value = "";
             
-            // Ocultamos marcas y mostramos productos
             document.getElementById('seccion-marcas-menu').style.display = 'none';
             document.getElementById('seccion-productos-lista').style.display = 'block';
             
-            // Renderizar la barra de subcategorías dinámicamente
             renderizarBarraSubcategorias(marca);
             
-            // Filtrar productos por marca principal
             let filtrados = todosLosProductos.filter(p => p.marca && p.marca.toLowerCase() === marca.toLowerCase());
 
-            // Si hay subcategoría seleccionada, filtramos adicionalmente
             if (subcategoriaActualGlobal !== "TODOS") {
                 filtrados = filtrados.filter(p => p.subcategoria && p.subcategoria.toLowerCase() === subcategoriaActualGlobal.toLowerCase());
             }
@@ -151,9 +157,11 @@
             filtrados.forEach(p => {
                 const tarjeta = document.createElement('div');
                 tarjeta.className = 'bloque-afiche-promo'; 
-                tarjeta.setAttribute('data-permite-mitad', p.permitemitad);
                 
-                const estaAgotado = p.disponible === "False" || p.disponible === false;
+                const permiteMitadValor = p.permitemitad === "True" || p.permitemitad === true;
+                tarjeta.setAttribute('data-permite-mitad', permiteMitadValor);
+                
+                const estaAgotado = p.disponible === false || p.disponible === "False" || p.disponible === "false";
                 if (estaAgotado) {
                     tarjeta.classList.add('producto-agotado');
                 }
@@ -163,9 +171,12 @@
                     <h3>${p.nombre}</h3>
                     <p class="precio-unitario">$${Number(p.precio).toLocaleString('es-CO')}</p>
                     <div class="control-cantidad">
-                        <button class="btn-resta" onclick="cambiarCantidad(this, -1)" ${estaAgotado ? 'disabled' : ''}>-</button>
-                        <span class="cantidad">${estaAgotado ? 'AGOTADO' : '0'}</span>
-                        <button class="btn-suma" onclick="cambiarCantidad(this, 1)" ${estaAgotado ? 'disabled' : ''}>+</button>
+                        ${estaAgotado ? 
+                            `<span class="cantidad texto-agotado" style="width: 100%; color: #d32f2f; font-weight: bold; text-align: center; padding: 5px 0;">AGOTADO</span>` : 
+                            `<button class="btn-resta" onclick="cambiarCantidad(this, -1)">-</button>
+                             <span class="cantidad">0</span>
+                             <button class="btn-suma" onclick="cambiarCantidad(this, 1)">+</button>`
+                        }
                     </div>
                 `;
                 contenedor.appendChild(tarjeta);
@@ -180,7 +191,6 @@
 
             contenedorBarra.innerHTML = "";
 
-            // Obtener subcategorías únicas de la marca seleccionada
             const productosMarca = todosLosProductos.filter(p => p.marca && p.marca.toLowerCase() === marca.toLowerCase());
             const subcatsSet = new Set();
             
@@ -190,7 +200,6 @@
                 }
             });
 
-            // Si no hay subcategorías reales, ocultamos la barra
             if (subcatsSet.size === 0) {
                 contenedorBarra.style.display = "none";
                 return;
@@ -230,9 +239,15 @@
                 let nombre = tarjeta.querySelector('h3').innerText.trim().toLowerCase();
                 let item = pedidoGuardado.find(i => i.nombre.trim().toLowerCase() === nombre);
                 if (item) {
-                    tarjeta.querySelector('.cantidad').innerText = item.cantidad;
+                    let spanCantidad = tarjeta.querySelector('.cantidad');
+                    if(spanCantidad && !tarjeta.classList.contains('producto-agotado')) {
+                        spanCantidad.innerText = item.cantidad;
+                    }
                 } else {
-                    tarjeta.querySelector('.cantidad').innerText = "0";
+                    let spanCantidad = tarjeta.querySelector('.cantidad');
+                    if(spanCantidad && !tarjeta.classList.contains('producto-agotado')) {
+                        spanCantidad.innerText = "0";
+                    }
                 }
             });
             if(typeof actualizarTotalGlobal === 'function') actualizarTotalGlobal();

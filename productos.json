@@ -2118,7 +2118,7 @@
     "marca": "ponymalta",
     "subcategoria": "pony",
     "nombre": "pony malta pet 200cm x30u",
-    "precio": "45000",
+    "precio": "46000",
     "imagen": "img/ponymalta/ponylonc.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -3873,7 +3873,7 @@
     "marca": "dulces",
     "subcategoria": "aldor",
     "nombre": "frunas masticable bolsa x26u",
-    "precio": "9900",
+    "precio": "9000",
     "imagen": "img/dulces/aldor/frunasmas.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -3881,17 +3881,8 @@
   {
     "marca": "dulces",
     "subcategoria": "aldor",
-    "nombre": "frunas rellenas masticables x26u",
-    "precio": "8000",
-    "imagen": "img/dulces/aldor/frunasmast.jpg",
-    "permitemitad": "False",
-    "disponible": ""
-  },
-  {
-    "marca": "dulces",
-    "subcategoria": "aldor",
     "nombre": "galletas glacitas toffe x6u",
-    "precio": "6200",
+    "precio": "7200",
     "imagen": "img/dulces/aldor/glactoffe.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -3900,7 +3891,7 @@
     "marca": "dulces",
     "subcategoria": "aldor",
     "nombre": "galletas glacitas chocolate x6u",
-    "precio": "6200",
+    "precio": "7200",
     "imagen": "img/dulces/aldor/glacichoco.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -3909,7 +3900,7 @@
     "marca": "dulces",
     "subcategoria": "aldor",
     "nombre": "galletas glacitas fresa x6u",
-    "precio": "6200",
+    "precio": "7200",
     "imagen": "img/dulces/aldor/glacifresa.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -3918,7 +3909,7 @@
     "marca": "dulces",
     "subcategoria": "aldor",
     "nombre": "galletas glacitas limon x6u",
-    "precio": "6200",
+    "precio": "7200",
     "imagen": "img/dulces/aldor/glaclimon.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -3927,7 +3918,7 @@
     "marca": "dulces",
     "subcategoria": "aldor",
     "nombre": "galletas glacitas choconieve x6u",
-    "precio": "6200",
+    "precio": "7200",
     "imagen": "img/dulces/aldor/glacichoconieve.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -3954,7 +3945,7 @@
     "marca": "dulces",
     "subcategoria": "aldor",
     "nombre": "galleta muu leche x18u",
-    "precio": "5400",
+    "precio": "7800",
     "imagen": "img/dulces/aldor/muuleche.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -3981,7 +3972,7 @@
     "marca": "dulces",
     "subcategoria": "aldor",
     "nombre": "brownie mama mia arequipe 70gr x1u",
-    "precio": "2700",
+    "precio": "2900",
     "imagen": "img/dulces/aldor/mamamia.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -4008,7 +3999,7 @@
     "marca": "dulces",
     "subcategoria": "aldor",
     "nombre": "pin pop bolsa surtida x24u",
-    "precio": "8000",
+    "precio": "7500",
     "imagen": "img/dulces/aldor/pinpop.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -4206,7 +4197,7 @@
     "marca": "dulces",
     "subcategoria": "super",
     "nombre": "trolli xl 70gr x20u",
-    "precio": "30000",
+    "precio": "34000",
     "imagen": "img/dulces/super/trolli70g.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -5348,8 +5339,8 @@
   {
     "marca": "dulces",
     "subcategoria": "adams",
-    "nombre": "Oreo  X6U",
-    "precio": "8700",
+    "nombre": "Oreo  X10U",
+    "precio": "14500",
     "imagen": "img/dulces/adams/oreo6.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -5430,7 +5421,7 @@
     "marca": "suerox",
     "subcategoria": "suero",
     "nombre": "Suerox 630 sicpack surtidoa",
-    "precio": "27000",
+    "precio": "30000",
     "imagen": "img/suerox/sueroxsixck.jpg",
     "permitemitad": "False",
     "disponible": ""

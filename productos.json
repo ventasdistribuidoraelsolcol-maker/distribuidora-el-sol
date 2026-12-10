@@ -102,7 +102,7 @@
     "marca": "coca-cola",
     "subcategoria": "gaseosa",
     "nombre": "coca cola pet 3ltr x6u",
-    "precio": "55000",
+    "precio": "56500",
     "imagen": "img/coca-cola/coca3litros.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -213,7 +213,7 @@
     "precio": "15000",
     "imagen": "img/coca-cola/quatrominipet.jpg",
     "permitemitad": "False",
-    "disponible": "False"
+    "disponible": ""
   },
   {
     "marca": "coca-cola",
@@ -303,7 +303,7 @@
     "precio": "15000",
     "imagen": "img/coca-cola/kola250.jpg",
     "permitemitad": "False",
-    "disponible": "False"
+    "disponible": ""
   },
   {
     "marca": "coca-cola",
@@ -354,7 +354,7 @@
     "marca": "coca-cola",
     "subcategoria": "agua",
     "nombre": "agua brisa gas 600 mlx24u",
-    "precio": "33500",
+    "precio": "34000",
     "imagen": "img/coca-cola/brisagas600.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -363,7 +363,7 @@
     "marca": "coca-cola",
     "subcategoria": "agua",
     "nombre": "agua brisa natural 600 mlx24u",
-    "precio": "33500",
+    "precio": "34000",
     "imagen": "img/coca-cola/brisanatural600.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -606,7 +606,7 @@
     "marca": "postobon",
     "subcategoria": "gaseosa",
     "nombre": "bretaña vidrio sixpack 330ml",
-    "precio": "13000",
+    "precio": "13500",
     "imagen": "img/postobon/bretaña300.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -786,7 +786,7 @@
     "marca": "postobon",
     "subcategoria": "gaseosa",
     "nombre": "pet surtida 400ml x15u",
-    "precio": "30000",
+    "precio": "30500",
     "imagen": "img/postobon/postb400sur.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -795,7 +795,7 @@
     "marca": "postobon",
     "subcategoria": "gaseosa",
     "nombre": "pet manzana 400ml x15u",
-    "precio": "30000",
+    "precio": "30500",
     "imagen": "img/postobon/fleximanzana400.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -804,7 +804,7 @@
     "marca": "postobon",
     "subcategoria": "gaseosa",
     "nombre": "pet colombiana 400ml x15u",
-    "precio": "30000",
+    "precio": "30500",
     "imagen": "img/postobon/colom400.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -813,7 +813,7 @@
     "marca": "postobon",
     "subcategoria": "gaseosa",
     "nombre": "pet uva 400ml x15u",
-    "precio": "30000",
+    "precio": "30500",
     "imagen": "img/postobon/flexiuva400.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -822,7 +822,7 @@
     "marca": "postobon",
     "subcategoria": "gaseosa",
     "nombre": "pet zup 400ml x15u",
-    "precio": "30000",
+    "precio": "30500",
     "imagen": "img/postobon/zup400.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -831,7 +831,7 @@
     "marca": "postobon",
     "subcategoria": "gaseosa",
     "nombre": "pet naranja 400ml x15u",
-    "precio": "30000",
+    "precio": "30500",
     "imagen": "img/postobon/naranja400.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -840,7 +840,7 @@
     "marca": "postobon",
     "subcategoria": "gaseosa",
     "nombre": "pet pepsi 400ml x15u",
-    "precio": "30000",
+    "precio": "30500",
     "imagen": "img/postobon/pepsi400.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -849,7 +849,7 @@
     "marca": "postobon",
     "subcategoria": "gaseosa",
     "nombre": "pet canadry 400ml x15u",
-    "precio": "30000",
+    "precio": "30500",
     "imagen": "img/postobon/canadry400.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -911,8 +911,8 @@
   {
     "marca": "postobon",
     "subcategoria": "gaseosa",
-    "nombre": "pepsi 1.5ltrs x12u",
-    "precio": "43000",
+    "nombre": "pepsi 1.75ltrs x12u",
+    "precio": "48000",
     "imagen": "img/postobon/pepsi1.5.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -920,8 +920,8 @@
   {
     "marca": "postobon",
     "subcategoria": "gaseosa",
-    "nombre": "manzana 1.5ltrs x12u",
-    "precio": "43000",
+    "nombre": "manzana 1.75ltrs x12u",
+    "precio": "48000",
     "imagen": "img/postobon/manzana1.5.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -929,8 +929,8 @@
   {
     "marca": "postobon",
     "subcategoria": "gaseosa",
-    "nombre": "colombiana 1.5ltrs x12u",
-    "precio": "43000",
+    "nombre": "colombiana 1.75ltrs x12u",
+    "precio": "48000",
     "imagen": "img/postobon/colombiana1.5 (2).jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -938,8 +938,8 @@
   {
     "marca": "postobon",
     "subcategoria": "gaseosa",
-    "nombre": "uva 1.5ltrs x12u",
-    "precio": "43000",
+    "nombre": "uva 1.75ltrs x12u",
+    "precio": "48000",
     "imagen": "img/postobon/uva1.5.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -947,8 +947,8 @@
   {
     "marca": "postobon",
     "subcategoria": "gaseosa",
-    "nombre": "naranja 1.5ltrs x12u",
-    "precio": "43000",
+    "nombre": "naranja 1.75ltrs x12u",
+    "precio": "48000",
     "imagen": "img/postobon/naranja1.5.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -956,8 +956,8 @@
   {
     "marca": "postobon",
     "subcategoria": "gaseosa",
-    "nombre": "zup 1.5ltrs x12u",
-    "precio": "43000",
+    "nombre": "zup 1.75ltrs x12u",
+    "precio": "48000",
     "imagen": "img/postobon/zup1.5.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -1650,7 +1650,7 @@
     "marca": "beer",
     "subcategoria": "central cv",
     "nombre": "cerveza Mitica lata 310cm x24u",
-    "precio": "61000",
+    "precio": "60000",
     "imagen": "img/beer/miticanatural310.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -1659,7 +1659,7 @@
     "marca": "beer",
     "subcategoria": "central cv",
     "nombre": "cerveza Mitica Botella x24u",
-    "precio": "61000",
+    "precio": "60000",
     "imagen": "img/beer/miticabotella.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -1668,7 +1668,7 @@
     "marca": "beer",
     "subcategoria": "central cv",
     "nombre": "cerveza Mitica lata light 310cm x24u",
-    "precio": "61000",
+    "precio": "60000",
     "imagen": "img/beer/miticaligera310.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -1677,7 +1677,7 @@
     "marca": "beer",
     "subcategoria": "bavaria",
     "nombre": "cerveza kaufmann 330cm x24u",
-    "precio": "35000",
+    "precio": "36000",
     "imagen": "img/beer/kouff.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -1686,7 +1686,7 @@
     "marca": "beer",
     "subcategoria": "bavaria",
     "nombre": "poker vidrio 330cm x30u",
-    "precio": "69000",
+    "precio": "71000",
     "imagen": "img/beer/pokerbot.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -1695,7 +1695,7 @@
     "marca": "beer",
     "subcategoria": "bavaria",
     "nombre": "aguila vidrio 330cm x30u",
-    "precio": "69000",
+    "precio": "71000",
     "imagen": "img/beer/aguilabot.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -1713,7 +1713,7 @@
     "marca": "beer",
     "subcategoria": "bavaria",
     "nombre": "aguila lata 330cm x24u",
-    "precio": "68000",
+    "precio": "69000",
     "imagen": "img/beer/aguilal.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -1731,7 +1731,7 @@
     "marca": "beer",
     "subcategoria": "bavaria",
     "nombre": "aguila light vidrio 330cm x30u",
-    "precio": "71000",
+    "precio": "73000",
     "imagen": "img/beer/lightcerv.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -1785,7 +1785,7 @@
     "marca": "beer",
     "subcategoria": "bavaria",
     "nombre": "costeña original lata 330cm x24u",
-    "precio": "46000",
+    "precio": "47000",
     "imagen": "img/beer/costeñagrislata.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -1848,7 +1848,7 @@
     "marca": "beer",
     "subcategoria": "bavaria",
     "nombre": "budweiser caja botella no retor 250cm x24u",
-    "precio": "57000",
+    "precio": "000",
     "imagen": "img/beer/budwebot.jpg",
     "permitemitad": "False",
     "disponible": "false"
@@ -1857,7 +1857,7 @@
     "marca": "beer",
     "subcategoria": "bavaria",
     "nombre": "budweiser lata 269cm x24u",
-    "precio": "57000",
+    "precio": "58000",
     "imagen": "img/beer/budweiserl.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -1866,7 +1866,7 @@
     "marca": "beer",
     "subcategoria": "bavaria",
     "nombre": "coronita bot no retornable 210cm x24u",
-    "precio": "70000",
+    "precio": "72500",
     "imagen": "img/beer/coronita.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -1965,7 +1965,7 @@
     "marca": "bigcola",
     "subcategoria": "gaseosa",
     "nombre": "big cola pet negra 1.75 ltrs x8u",
-    "precio": "24000",
+    "precio": "26500",
     "imagen": "img/bigcola/bignegra1.75.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -2028,7 +2028,7 @@
     "marca": "bigcola",
     "subcategoria": "jugos",
     "nombre": "cifrut pet mora 1.75 ltrs x8u",
-    "precio": "24000",
+    "precio": "26500",
     "imagen": "img/bigcola/cifrut1.7.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2037,7 +2037,7 @@
     "marca": "bigcola",
     "subcategoria": "jugos",
     "nombre": "cifrut petgranadilla 1.75 ltrs x8u",
-    "precio": "24000",
+    "precio": "26500",
     "imagen": "img/bigcola/cifrutgran1.7.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2046,7 +2046,7 @@
     "marca": "bigcola",
     "subcategoria": "jugos",
     "nombre": "cifrut pet naranja 1.75 ltrs x8u",
-    "precio": "24000",
+    "precio": "26500",
     "imagen": "img/bigcola/cifrutnara1.7.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2091,7 +2091,7 @@
     "marca": "bigcola",
     "subcategoria": "agua",
     "nombre": "agua cielo natural pet 600ml x24u",
-    "precio": "25000",
+    "precio": "27000",
     "imagen": "img/bigcola/cielo600ml.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2100,7 +2100,7 @@
     "marca": "bigcola",
     "subcategoria": "agua",
     "nombre": "agua cielo natural pet chupo 1 ltrs x12u",
-    "precio": "22000",
+    "precio": "24000",
     "imagen": "img/bigcola/cielochupo.jpg",
     "permitemitad": "False",
     "disponible": ""
@@ -2181,7 +2181,7 @@
     "marca": "cigarillos",
     "subcategoria": "coltabaco",
     "nombre": "rothmans azul x10",
-    "precio": "128000",
+    "precio": "132000",
     "imagen": "img/cigarrillos/rothmans-azul.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2190,7 +2190,7 @@
     "marca": "cigarillos",
     "subcategoria": "coltabaco",
     "nombre": "rothmans blanco x10",
-    "precio": "101000",
+    "precio": "103000",
     "imagen": "img/cigarrillos/rothmansblanco.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2199,7 +2199,7 @@
     "marca": "cigarillos",
     "subcategoria": "coltabaco",
     "nombre": "rothmans gris x10",
-    "precio": "128000",
+    "precio": "132000",
     "imagen": "img/cigarrillos/rothmans-gris.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2208,7 +2208,7 @@
     "marca": "cigarillos",
     "subcategoria": "coltabaco",
     "nombre": "lucky rojo x10",
-    "precio": "147000",
+    "precio": "151000",
     "imagen": "img/cigarrillos/luckyrojo.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2217,7 +2217,7 @@
     "marca": "cigarillos",
     "subcategoria": "coltabaco",
     "nombre": "lucky strike blanco x10",
-    "precio": "147000",
+    "precio": "151000",
     "imagen": "img/cigarrillos/luckyblanco.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2226,7 +2226,7 @@
     "marca": "cigarillos",
     "subcategoria": "coltabaco",
     "nombre": "lucky alaska x10",
-    "precio": "147000",
+    "precio": "151000",
     "imagen": "img/cigarrillos/luckyalaska.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2235,7 +2235,7 @@
     "marca": "cigarillos",
     "subcategoria": "protabaco",
     "nombre": "malboro rojo x10",
-    "precio": "141000",
+    "precio": "150000",
     "imagen": "img/cigarrillos/malbororojo.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2253,7 +2253,7 @@
     "marca": "cigarillos",
     "subcategoria": "protabaco",
     "nombre": "malboro fusion x10",
-    "precio": "144000",
+    "precio": "154000",
     "imagen": "img/cigarrillos/malborofusion.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2262,7 +2262,7 @@
     "marca": "cigarillos",
     "subcategoria": "protabaco",
     "nombre": "malboro sandia x10",
-    "precio": "144000",
+    "precio": "154000",
     "imagen": "img/cigarrillos/malborosandia.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2271,7 +2271,7 @@
     "marca": "cigarillos",
     "subcategoria": "protabaco",
     "nombre": "malboro verde azul x10",
-    "precio": "115000",
+    "precio": "124000",
     "imagen": "img/cigarrillos/malbveraz.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2280,7 +2280,7 @@
     "marca": "cigarillos",
     "subcategoria": "protabaco",
     "nombre": "malboro rosado x10",
-    "precio": "115000",
+    "precio": "124000",
     "imagen": "img/cigarrillos/malbrosa.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2289,7 +2289,7 @@
     "marca": "cigarillos",
     "subcategoria": "protabaco",
     "nombre": "l & m azul selection x10",
-    "precio": "84000",
+    "precio": "94000",
     "imagen": "img/cigarrillos/lymselec.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2298,7 +2298,7 @@
     "marca": "cigarillos",
     "subcategoria": "protabaco",
     "nombre": "l & m blanco x10",
-    "precio": "101000",
+    "precio": "108000",
     "imagen": "img/cigarrillos/lymblanco.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2307,7 +2307,7 @@
     "marca": "cigarillos",
     "subcategoria": "protabaco",
     "nombre": "l & m purple evo x10",
-    "precio": "93000",
+    "precio": "107000",
     "imagen": "img/cigarrillos/lymmora.jpg",
     "permitemitad": "True",
     "disponible": ""
@@ -2316,7 +2316,7 @@
     "marca": "cigarillos",
     "subcategoria": "protabaco",
     "nombre": "l & m sandia x10",
-    "precio": "93000",
+    "precio": "107000",
     "imagen": "img/cigarrillos/lymsandia.jpg",
     "permitemitad": "True",
     "disponible": ""
